@@ -149,9 +149,9 @@ def detect_liturgical_season(d: date) -> str:
             return advent_sunday_name(d, adv_start)
         return "Advent"
 
-    # Christmas season (covers Jan 1..Jan 5 or Dec 25..Dec31)
+    # Christmas season (covers Dec 25..Dec31 and Jan 1..Jan 5)
     if christmas_start <= d <= christmas_end:
-        return "Christmas Season"
+        return "Christmastide"
 
     # Epiphany (Jan 6)
     if d.month == 1 and d.day == 6:
